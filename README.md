@@ -11,8 +11,8 @@ I started learning programming **independently through online courses and tutori
 What began as curiosity turned into a real passion for **AI**, **deep learning**, and **complex problem solving**.
 
 🎓 I’ve completed several **Udemy certifications**:
-- Machine Learning ([certificat](assets/machine-learning-a-to-z-certificat.pdf))
-- Deep Learning ([certificat](assets/deep-learning-a-to-z-certificat.pdf))
+- Machine Learning ([certificat](assets/machine-learning-a-to-z-certificat.jpg))
+- Deep Learning ([certificat](assets/deep-learning-a-to-z-certificat.jpg))
 - Reinforcement Learning (currently learning)
 
 ---
